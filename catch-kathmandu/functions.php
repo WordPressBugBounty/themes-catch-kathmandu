@@ -375,8 +375,8 @@ function catchkathmandu_logo_migrate() {
 	            'attachment_id' => $header_image_id,
 	            'url'           => $options['featured_header_image'],
 	            'thumbnail_url' => isset( $header_image_thumbnail_size[0] ) ? $header_image_thumbnail_size[0] : '',
-	            'height'        => $header_image['height'],
-	            'width'         => $header_image['width'],
+	            'height'        => isset( $header_image['height'] ) ? $header_image['height'] : '',
+	            'width'         => isset( $header_image['width'] ) ? $header_image['width'] : '',
 	        );
 
 			set_theme_mod( 'header_image', esc_url_raw( $options['featured_header_image'] ) );
